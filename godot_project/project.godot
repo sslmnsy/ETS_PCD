@@ -1,0 +1,8 @@
+config_version=5
+
+[application]
+
+config/name="ETS-PCD"
+run/main_scene="uid://chbapnujwr0bg"
+config/features=PackedStringArray("4.4", "Forward Plus")
+config/icon="res://icon.svg"
